@@ -8,6 +8,7 @@
     "home": "Inicio",
     "servicios": "Servicios",
     "proyectos": "Proyectos",
+    "galeria": "Proyectos Recientes",
     "contacto": "Contacto"
   },
   "porQue": {
@@ -24,7 +25,7 @@
   },
   "acerca": {
     "titulo": "Acerca de Nosotros",
-    "parrafo1": "Somos electricistas certificados con licencia <1>1041959</1> y más de <2>20 años de experiencia</2> en el sector.",
+    "parrafo1": "Somos electricistas certificados con licencia 1041959 y con más de 20 años de experiencia en el sector.",
     "parrafo2": "Cumplimos con todos los códigos eléctricos del estado de California y ofrecemos atención profesional, segura y garantizada para cada proyecto.",
     "lista": [
       "Licencia vigente y asegurados",
@@ -41,6 +42,7 @@
   "correo": "Tu correo electrónico",
   "mensaje": "¿En qué podemos ayudarte?",
   "boton": "Enviar mensaje",
+  "enviando": "Enviando...",
   "exito": "¡Mensaje enviado! Te contactaremos pronto.",
   "error": "Error al enviar el mensaje. Intenta de nuevo."
 },

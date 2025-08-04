@@ -2,6 +2,7 @@ import React from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import { useTranslation } from "react-i18next";
 
 const imagenes = [
   "/12.jpg",
@@ -19,6 +20,7 @@ const imagenes = [
 ];
 
 export default function Galeria() {
+  const { t } = useTranslation();
   const settings = {
     dots: true,
     infinite: true,
@@ -44,8 +46,8 @@ export default function Galeria() {
       style={{ scrollMarginTop: "90px" }} // Ajusta según el alto de tu navbar
     >
       <div className="max-w-4xl mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 text-[#23272F]">
-          Galería de Trabajos
+        <h2 className="text-3xl md:text-4xl font-extrabold text-center text-[#23272F] mb-8">
+          {t("navbar.galeria")}
         </h2>
         <Slider {...settings}>
           {imagenes.map((src, idx) => (

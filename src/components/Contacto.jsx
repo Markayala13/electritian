@@ -1,31 +1,38 @@
 
 import React, { useRef, useState } from "react";
-import emailjs from "@emailjs/browser";
 import { useTranslation } from "react-i18next";
+import emailjs from '@emailjs/browser';
 
 export default function Contacto() {
   const { t } = useTranslation();
   const form = useRef();
   const [enviado, setEnviado] = useState(false);
+  const [enviando, setEnviando] = useState(false);
 
-  const sendEmail = (e) => {
+  const sendEmail = async (e) => {
     e.preventDefault();
-    emailjs
-      .sendForm(
-        "service_gp73grc", // Tu Service ID
-        "template_xy1dbks", // Tu Template ID
+    setEnviando(true);
+
+    try {
+      const result = await emailjs.sendForm(
+        'service_gp73grc',
+        'template_xy1dbks',
         form.current,
-        "xG8m8azZGL94ju0Im" // Tu Public Key
-      )
-      .then(
-        () => {
-          setEnviado(true);
-          form.current.reset();
-        },
-        () => {
-          alert(t("contacto.error"));
-        }
+        'xG8m8azZGL94ju0Im'
       );
+
+      if (result.status === 200) {
+        setEnviado(true);
+        form.current.reset();
+      } else {
+        alert(t("contacto.error"));
+      }
+    } catch (error) {
+      console.error('Error enviando email:', error);
+      alert(t("contacto.error"));
+    } finally {
+      setEnviando(false);
+    }
   };
 
   return (
@@ -58,9 +65,14 @@ export default function Contacto() {
           />
           <button
             type="submit"
-            className="bg-[#FFD700] text-[#23272F] font-bold py-3 rounded-lg hover:bg-[#00BFA6] hover:text-white transition"
+            disabled={enviando}
+            className={`font-bold py-3 rounded-lg transition ${
+              enviando 
+                ? 'bg-gray-400 text-white cursor-not-allowed' 
+                : 'bg-[#FFD700] text-[#23272F] hover:bg-[#00BFA6] hover:text-white'
+            }`}
           >
-            {t("contacto.boton")}
+            {enviando ? t("contacto.enviando") || "Enviando..." : t("contacto.boton")}
           </button>
           {enviado && (
             <div className="text-green-600 font-semibold text-center">

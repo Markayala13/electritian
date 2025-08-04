@@ -8,7 +8,7 @@ export default function Footer() {
         {/* Información de contacto */}
         <div className="flex flex-col gap-2 items-center md:items-start">
           <div className="flex items-center gap-2">
-            <FiMail /> <span>kandgelectricalservice@gmail.com</span>
+            <FiMail /> <span>Kandgelectricalservice@gmail.com</span>
           </div>
           <div className="flex items-center gap-2">
             <FiPhone /> <span>(818) 481-0531</span>

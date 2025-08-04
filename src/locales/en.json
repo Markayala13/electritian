@@ -8,6 +8,7 @@
     "home": "Home",
     "servicios": "Services",
     "proyectos": "Projects",
+    "galeria": "Latest Projects",
     "contacto": "Contact"
   },
   "porQue": {
@@ -24,7 +25,7 @@
   },
   "acerca": {
     "titulo": "About Us",
-    "parrafo1": "We are certified electricians with license <1>1041959</1> and over <2>20 years of experience</2> in the field.",
+    "parrafo1": "We are certified electricians with license 1041959 and over 20 years of experience in the field.",
     "parrafo2": "We comply with all California state electrical codes and offer professional, safe, and guaranteed service for every project.",
     "lista": [
       "Valid license and insured",
@@ -41,6 +42,7 @@
   "correo": "Your email",
   "mensaje": "How can we help you?",
   "boton": "Send message",
+  "enviando": "Sending...",
   "exito": "Message sent! We will contact you soon.",
   "error": "Error sending the message. Please try again."
 },

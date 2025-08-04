@@ -21,7 +21,7 @@ export default function Servicios() {
   return (
     <section id="servicios" className="bg-[#F5F7FA] py-20">
       <div className="max-w-6xl mx-auto px-4">
-        <h2 className="text-3xl md:text-5xl font-extrabold text-center text-[#23272F] mb-4">
+        <h2 className="text-3xl md:text-4xl font-extrabold text-center text-[#23272F] mb-4">
           {t("servicios.titulo")}
         </h2>
         <p className="text-lg text-center text-[#5A6B68] mb-12 max-w-3xl mx-auto">

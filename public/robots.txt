@@ -1,3 +1,21 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+
+# Sitemap
+Sitemap: https://kandgelectricalservice.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /backend/
+
+# Allow important pages
+Allow: /
+Allow: /servicios
+Allow: /contacto
+Allow: /acerca
+Allow: /galeria

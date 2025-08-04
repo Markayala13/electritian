@@ -20,7 +20,7 @@ export default function Header() {
       </div>
       <div className="mt-4 md:mt-0 flex flex-col md:items-end text-[#5A6B68] gap-2">
        <span className="flex items-center gap-2 font-semibold">
-  <FiPhone /> 818 4810531
+  <FiPhone /> 818-481-0531
 </span>
 <span className="flex items-center gap-2 font-semibold">
   <FiMail /> Kandgelectricalservice@gmail.com

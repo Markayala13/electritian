@@ -8,8 +8,8 @@ i18n.use(initReactI18next).init({
     en: { translation: en },
     es: { translation: es },
   },
-  lng: "es", // idioma inicial
-  fallbackLng: "es",
+  lng: "en", // idioma inicial
+  fallbackLng: "en",
   interpolation: { escapeValue: false },
 });
 

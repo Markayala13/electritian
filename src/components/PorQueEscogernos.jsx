@@ -9,7 +9,7 @@ export default function PorQueEscogernos() {
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
         {/* Explicación a la izquierda */}
         <div className="flex-1">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#23272F] mb-4">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-center text-[#23272F] mb-4">
             {t("porQue.titulo")}
           </h2>
           <p className="text-lg text-[#5A6B68] mb-4">

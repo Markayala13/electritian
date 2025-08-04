@@ -9,13 +9,11 @@ export default function Acerca() {
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
         {/* Texto a la izquierda */}
         <div className="bg-[#F5F7FA] rounded-2xl shadow-xl p-8 flex-1">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#23272F] mb-4">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-center text-[#23272F] mb-4">
             {t("acerca.titulo")}
           </h2>
           <p className="text-lg text-[#5A6B68] mb-4">
-            <Trans i18nKey="acerca.parrafo1">
-              Somos electricistas certificados con licencia <span className="font-bold text-[#5A6B68]">1041959</span> y más de <span className="font-bold text-[#00BFA6]">20 años de experiencia</span> en el sector.
-            </Trans>
+            {t("acerca.parrafo1")}
           </p>
           <p className="text-lg text-[#5A6B68] mb-4">
             {t("acerca.parrafo2")}

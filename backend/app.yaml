@@ -1,0 +1,18 @@
+# Configuración para Hostinger Node.js
+# Este archivo puede ser usado como referencia
+
+runtime: nodejs18
+
+env_variables:
+  NODE_ENV: production
+  PORT: 3001
+  SENDGRID_API_KEY: SG.your_sendgrid_api_key_here
+  COMPANY_EMAIL: Kandgelectricalservice@gmail.com
+  FRONTEND_URL: https://kandgelectricalservice.com
+
+# Archivos a ignorar en deployment
+skip_files:
+  - node_modules/
+  - .env
+  - .git/
+  - *.log 
